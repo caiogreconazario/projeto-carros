@@ -1,0 +1,23 @@
+@media (min-width: 1200px) {
+  .imagem.gt3 {
+    object-position: center 72%; /* sobe a imagem apenas em telas grandes */
+  }
+}
+
+@media(min-width:1200px) {
+    .imagem.mustang {
+        object-position: center 68%;
+    }
+}
+
+@media(min-width:1200px){
+    .imagem.bmw{
+        object-position: center 72%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .imagem.pagani{
+        object-position: center 72%;
+    }
+}

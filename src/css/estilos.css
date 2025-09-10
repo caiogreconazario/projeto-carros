@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.imagem {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  margin: 0;
+ 
+}
+
+main::after {
+  content: '';
+  position: center;
+  top: 0;
+  left: 0;
+  min-height: 100vh;
+  width: 80vh;
+}
+
+main .carro {
+  display: none;
+  height: 100vh;
+}
+
+main .carro.selecionado {
+  display: block;
+}
+
+main .carro.imagem {
+  width: 100vh;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.conteudo {
+  color: aliceblue;
+  position: absolute;
+  left: 18px;
+  font-size: 23px;
+  top: 28px;
+  padding-left: 15px;
+text-shadow:
+    -1px -1px 0 #000,
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+
+}
+
+.setas {
+  list-style: none;
+  position: absolute;
+  top: 50%;
+  /* centro vertical */
+  left: 50%;
+  /* centro horizontal */
+  transform: translate(-50%, -50%);
+  /* centraliza certinho */
+  display: flex;
+  gap: 35px;
+ 
+  /* espaço entre as setas */
+}
+
+/* estilo das setas individuais */
+.seta {
+  background-color: white;
+  background: none;
+  border: none;
+  cursor: pointer
+  
+}
+
+.seta img {
+  width: 65px;
+  /* tamanho das setas */
+  height: auto;
+
+}
+
+/* se quiser descer um pouquinho abaixo do centro */
+.setas {
+  top: 90%;
+  /* em vez de 50% */
+}
+
+.seta.d img {
+  transform: rotate(90deg);
+ 
+}
+
+.seta.e img {
+  transform: rotate(-90deg);
+}
+
+.seta:hover{
+  filter: drop-shadow(3px 3px 3px rgba(0,0,0,0.9))
+}
+
+.seta:active{
+  filter: none;
+}
+
+.seta img:hover{
+  opacity: 0.7; /* de 0 a 1 → quanto menor, mais escura */
+  transition: opacity 0.3s ease; /* suaviza o efeito */
+}
